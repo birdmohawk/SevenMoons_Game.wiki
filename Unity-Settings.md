@@ -1,5 +1,7 @@
 Unity settings for reference.
 
+**Remember if you need to experiment in Unity to do so in your own separate copy of the Unity scene file.**
+
 **IMPORTING SPRITES**
 
 _64 BIT_
