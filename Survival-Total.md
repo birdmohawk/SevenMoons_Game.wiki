@@ -15,3 +15,5 @@ Sanity > 5: +5 per party member
 Preferred Skill > 15: +5 per party member
 
 Maintain Shelter: +5
+
+Use Abandonded Shack as Lookout: +10
