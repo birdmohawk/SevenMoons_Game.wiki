@@ -31,9 +31,14 @@ Conjurer only exception (Sanity </= 2) and only becomes option to a player who h
 Threshold for Endings are:
 
 Homely Triumph: Focused on Town rebuild and Resource total > 150
+
 Triumph: Resource total >/= 150
+
 Success: 100
+
 Traumatic Escape: 50 < Resource Total < 100
+
 Death: Total wipe of party or Resource total < 20
+
 Imprisoned: 20 < Resource total < 50
 
