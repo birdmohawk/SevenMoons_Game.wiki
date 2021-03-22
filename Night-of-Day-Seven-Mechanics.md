@@ -1,6 +1,6 @@
 Once all task allotments are completed for the day, the screen fades to black then refocuses on the party surrounding a campfire.
 
-If Survival > 100;
+If Survival Total > 100;
 _Narrative regarding high hopes and the positivity surrounding the coming battle_
 
 If Survival Total </= 100 but >/= 50;
