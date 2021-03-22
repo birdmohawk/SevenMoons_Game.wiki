@@ -16,4 +16,4 @@ Preferred Skill > 15: +5 per party member
 
 Maintain Shelter: +5
 
-Use Abandonded Shack as Lookout: +10
+Use Abandoned Shack as Lookout: +10
