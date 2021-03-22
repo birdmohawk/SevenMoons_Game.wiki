@@ -1,41 +1,41 @@
-Below are a list of proposed Random Encounters of the Fae-like and unfae-like creatures of the Seven Moons Wood, as well as the options and consequences the player has with the creatures in question:
+Below are a list of proposed Random Encounters of the Fae-like and unFae-like creatures of the Seven Moons Wood, as well as the options and consequences the player has with the creatures in question:
 
-*  Werewolf
-* * Run Away
-* * Fight
+Werewolf
+* Run Away: -1 Hygiene, +2 Sanity
+* Fight: +3 Strenght, -2 Sanity
 
-*  Good Fairy
-* * Accept the deal
-* * Decline the offer
+Good Fairy
+* Accept the deal
+* Decline the offer
 
-*  Evil Fairy
-* * Accept the deal
-* * Decline the offer
+Evil Fairy
+* Accept the deal
+* Decline the offer
 
-*  Chaotic Fairy
-* * Accept the deal
-* * Decline the offer
+Chaotic Fairy
+* Accept the deal
+* Decline the offer
 
-*  Bored Fairy
-* * Accept the deal
-* * Decline the offer
+Bored Fairy
+* Accept the deal
+* Decline the offer
 
-*  Disguised Demon
-* * Accept the deal
-* * Decline the offer
+Disguised Demon
+* Accept the deal
+* Decline the offer
 
-*  Pixie Village
-* * Try holding up a house
-* * Ask for some pixie dust
+Pixie Village
+* Try holding up a house
+* Ask for some pixie dust
 
-*  Good Witch
-* * Try her brew
-* * Go for the knees!
+Good Witch
+* Try her brew
+* Go for the knees!:
 
-*  Evil Witch
-* * Try her brew
-* * Go for the knees!
+Evil Witch
+* Try her brew
+* Go for the knees!:
 
-*  Gnome Lord
-* * Bow as instructed
-* * Flick off his little gnome hat
+Gnome Lord
+* Bow as instructed:  -1 sanity, +5 Resource
+* Flick off his little gnome hat: +2 Intelligence, -1 strength
