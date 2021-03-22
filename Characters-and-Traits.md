@@ -1,4 +1,4 @@
-Speedy:
+**Speedy:**
 * Age: 16
 * Strength: 3
 * Agility: 7
@@ -7,7 +7,13 @@ Speedy:
 * Hygiene: 4
 * Sanity: 6
 
-Shulk:
+Unique Task: Juggle
+* Knives
+* Tennis Balls
+
+Unique Task: Attempt Obstacle Course
+
+**Shulk:**
 * Age: 19
 * Strength: 7
 * Agility: 3
@@ -16,7 +22,13 @@ Shulk:
 * Hygiene: 6
 * Sanity: 4
 
-Wiz: 
+Unique Task: Weight Lift
+* Log
+* "Insert_Random_Player"
+
+Unique Task: Push-ups
+
+**Wiz:** 
 * Age: 22
 * Strength: 5
 * Agility: 5
@@ -25,7 +37,13 @@ Wiz:
 * Hygiene: 6
 * Sanity: 4
 
-Hapi:
+Unique Task: Design/Improve Obstacle Course
+* Deadlier
+* Faster
+
+Unqiue Task: Fix electronics
+
+**Hapi:**
 * Age: 12
 * Strength: 5
 * Agility: 5
@@ -33,3 +51,9 @@ Hapi:
 * Charisma: 7
 * Hygiene: 4
 * Sanity: 6
+
+Unique Task: Take Photos
+* Of Nature
+* Of the team
+
+Unique Task: Encourage
