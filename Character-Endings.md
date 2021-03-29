@@ -2,7 +2,7 @@ _If Mystic Bargain was made_: (Insert_Character_Name), while jubilant in their s
 
 _If more than one character made a Mystic Bargain_: (Insert_Character_Name) was not alone, as (Insert_Other_Character_Name) joined them in remaining, now bound to the eternal service of their new masters.
 
-_Imprisoned (Bait, low stats, and Traumatic Escape ending)_: (Blank woke up in a cell of amber, surrounded by the creatures of the forest. They had fought valiantly, if not in vain, to escape from the cursed place, and now were subjected to the fate of all those who came before them.
+_Imprisoned (Bait, low stats, and Traumatic Escape ending)_: (Blank) woke up in a cell of amber, surrounded by the creatures of the forest. They had fought valiantly, if not in vain, to escape from the cursed place, and now were subjected to the fate of all those who came before them.
 
 _Died but not Death Ending_: Unfortunately, not everyone made the night. (Blank (& Blank etc. if more)) never awoke on the eighth day, their body(ies) lying face down in a pool of their own blood. And soon after, all memory of them faded from the world.
 
