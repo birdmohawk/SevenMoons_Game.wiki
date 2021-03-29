@@ -6,8 +6,12 @@ Unity settings for reference.
 
 _64 BIT_
 * Texture type: Sprite (2D and UI) 
+* Pixels per unit: 64
 * Filter mode: Point (no filter)
-* Max size: 128
-* Compression: Normal Quality
+* Compression: No compression
 
-_32 BIT_
+_TILEMAPS_
+* 64 x 64 
+* Pixels per unit: 100
+* Filter mode: Point (no filter)
+
