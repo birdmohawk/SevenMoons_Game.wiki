@@ -29,6 +29,6 @@ Crystal Cave
 * Shatter them for fun
 
 Abandoned Shack
-* Use as a lookout for the camp
-* Fix up
-* Use as private retreat
+* Use as a lookout for the camp: +5 Survival Total per use, +1 Sanity, +1 Intelligence
+* Fix up: -20 Resources, +1 Crystal Skull and +2 Amber
+* Use as private retreat: +3 Sanity, + 3 preferred Stat per use, no one else can use it
