@@ -1,2 +1,12 @@
 Unlocks Mysterious Village?
-Chop Wood
+
+* Chop Wood
+* Fish
+* Mine ore
+* Find evidence
+* Scavenge
+* Contemplate
+* Meditate
+* Hunt
+* Gather
+* Bath
