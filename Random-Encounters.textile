@@ -5,36 +5,36 @@ Werewolf
 * Fight: +3 Strenght, -2 Sanity
 
 Good Fairy
-* Accept the deal: +1 to preferred Stat, + 3 to weakened Stat
+* Accept the deal: +1 to preferred Stat, + 3 to weakened Stat (Does not count as Mystic Deal)
 * Decline the offer
 
 Evil Fairy
-* Accept the deal: +3 Strength, -2 Sanity
+* Accept the deal: +3 Strength, -2 Sanity, Mystic Deal
 * Decline the offer
 
 Chaotic Fairy
-* Accept the deal
-* Decline the offer
+* Accept the deal: Mystic Deal
+* Decline the offer:
 
 Bored Fairy
-* Accept the deal
-* Decline the offer
+* Accept the deal: -20 resources, +1 Sanity, -1 Hygiene, Mystic Deal
+* Decline the offer: -1 sanity
 
 Disguised Demon
-* Accept the deal
+* Accept the deal: Mystic Deal
 * Decline the offer
 
 Pixie Village
-* Try holding up a house: -2 Hygiene
+* Try holding up a house: -2 Hygiene, Survival Total -10
 * Ask for some pixie dust: +2 Agility
 
 Good Witch
 * Try her brew: +
-* Go for the knees!:
+* Go for the knees!: -3 in each stat
 
 Evil Witch
 * Try her brew: 
-* Go for the knees!:
+* Go for the knees!: Survival Total +10
 
 Gnome Lord
 * Bow as instructed:  -1 sanity, +5 Resource
