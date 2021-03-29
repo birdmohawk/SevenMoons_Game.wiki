@@ -39,3 +39,7 @@ Evil Witch
 Gnome Lord
 * Bow as instructed:  -1 sanity, +5 Resource
 * Flick off his little gnome hat: +2 Intelligence, -1 strength
+
+Fox Spirit
+* Follow: +2 Sanity, +2 Hygiene, +10 Survival Total
+* Ignore it
