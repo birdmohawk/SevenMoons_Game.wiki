@@ -11,8 +11,10 @@ Having Iron tools: + 10, halves resource gathering tasks
 Having Crystal tools: +15, quarters resource gathering tasks, replaces Iron Tools
 
 Sanity > 5: +5 per party member
+Sanity < 5: -5 per party member
 
 Preferred Skill > 15: +5 per party member
+Weakest skill < 5: -2 per party member
 
 Maintain Shelter: +5
 
