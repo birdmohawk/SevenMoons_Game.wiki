@@ -6,8 +6,6 @@ _Imprisoned_: The campers woke up in a cell of amber, surrounded by the creature
 
 _Died_: Unfortunately, not everyone made the night. (Blank (& Blank etc if more)) never awoke on the eighth day, their body(ies) lying face down in a pool of their own blood. And soon after, all memory of them faded from the world.
 
-_Everyone Died_: No one survived the nights events, no one lived on to tell the tale of the cursed woods. And in the end, the cycle would continue
-
 **Most Completed Task**
 
 **Success endings:**
@@ -26,7 +24,7 @@ _Chop Wood_: When (Blank) returned home, all they could do was chop wood. It pas
 
 _Naps/Meditation_: When they returned, most thought (Blank) went straight to bed due to fatigue. But after a week, it was clear they slept to get away from the nightmare of the real world. Eventually, (Blank) slept themselves comatose, and slowly fettered away to the end of their days
 
-_Mining_:
+_Mining_: No one would've thought (Blank) would turn to a dark cave for comfort
 
 _Successfully Investigated the Town, low sanity_: Upon returning home, a nagging feeling kept tugging at the back of (Blank)'s mind about the town. Every so often, they would see a sign from the cursed woods in their town, then another. Soon, they were on the streets preaching about doomed spirits and werewolves that take you in the middle of the night.
 
