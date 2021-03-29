@@ -8,10 +8,10 @@
 * Sanity: 6
 
 Unique Task: Juggle
-* Knives
-* Tennis Balls
+* Knives: +3 Agility (requires finding/making iron tools)
+* Tennis Balls: +1 Agility
 
-Unique Task: Attempt Obstacle Course
+Unique Task: Attempt Obstacle Course: +1 Hygiene, -1 Sanity
 
 **Shulk:**
 * Age: 19
@@ -23,10 +23,10 @@ Unique Task: Attempt Obstacle Course
 * Sanity: 4
 
 Unique Task: Weight Lift
-* Log
-* "Insert_Random_Player"
+* Log: +3 Strength (requires 20 resources)
+* "Insert_Random_Player": +1 Strength
 
-Unique Task: Push-ups
+Unique Task: Push-ups: +1 Sanity, - 1 Hygiene
 
 **Wiz:** 
 * Age: 22
@@ -38,10 +38,10 @@ Unique Task: Push-ups
 * Sanity: 4
 
 Unique Task: Design/Improve Obstacle Course
-* Deadlier
-* Faster
+* Deadlier: +3 Intelligence (Requires Iron tools)
+* Faster: +1 Intelligence
 
-Unqiue Task: Fix electronics
+Unqiue Task: Fix electronics: +1 Sanity, -1 Hygiene
 
 **Hapi:**
 * Age: 12
@@ -53,7 +53,7 @@ Unqiue Task: Fix electronics
 * Sanity: 6
 
 Unique Task: Take Photos
-* Of Nature
-* Of the team
+* Of Nature: +3 Charisma (Requires 7 Intelligence)
+* Of the team: +1 Charisma
 
-Unique Task: Encourage
+Unique Task: Encourage: +1 Hygiene, - 1 Sanity
