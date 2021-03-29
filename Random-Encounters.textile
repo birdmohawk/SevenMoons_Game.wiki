@@ -5,11 +5,11 @@ Werewolf
 * Fight: +3 Strenght, -2 Sanity
 
 Good Fairy
-* Accept the deal
+* Accept the deal: +1 to preferred Stat, + 3 to weakened Stat
 * Decline the offer
 
 Evil Fairy
-* Accept the deal
+* Accept the deal: +3 Strength, -2 Sanity
 * Decline the offer
 
 Chaotic Fairy
@@ -25,15 +25,15 @@ Disguised Demon
 * Decline the offer
 
 Pixie Village
-* Try holding up a house
-* Ask for some pixie dust
+* Try holding up a house: -2 Hygiene
+* Ask for some pixie dust: +2 Agility
 
 Good Witch
-* Try her brew
+* Try her brew: +
 * Go for the knees!:
 
 Evil Witch
-* Try her brew
+* Try her brew: 
 * Go for the knees!:
 
 Gnome Lord
