@@ -4,7 +4,60 @@ Suddenly, you jolt awake to the sounds of howling and realize you’re in a comp
 
 You find yourself surrounded by these four strangers tents, a small dim campfire, and the ruins of over unfortunate campers. Where the dirt road out begins, there stands a cracked notice board with a single piece of parchment. On it, scrawled rough ink, is a single phrase: 
 
-_THEY COME IN 7 DAYS_
+_THEY COME IN SEVEN DAYS_
+
+**Opening Character Sequence:**
+After the initial set-up (see above):
+
+Artemis: *Excited*“Come on you two, what does it say?” (personality of Bart Allen from Young Justice)
+
+Hapi: *nervous* (Think of innocent anime child (?))
+
+Griffin: *Questioning* “uhhhh…” (Farmer Himbo)
+
+Albert: “….do you even know how to read?” (Personality of Linhardt from FE3 Houses)
+
+Griffin: “Nope, no idea! All I’m seeing is funny scribbles”
+
+Albert: *Questioning*“Ugh…It was They Will Come in Seven Days, meaning…”
+
+Griffin: *Happy* “Oh I see now…then why not use the numbers. They use numbers on the farm.”
+
+Albert: *frustrated* “I can already see we are going to get along swimmingly”
+
+Albert: “In either case, people were here before us and whatever got them will be here at the end of the week. I presume it will all be quite terrible for us”
+
+All: *Nervous*
+
+Albert: *Tired* “Now if you’ll excuse me, I’m off to take a nap”
+
+Artemis: *Angry* “What!? You can’t take a nap after dropping a bombshell on us like that!”
+
+Hapi: *Angry* “We need a plan, not to sit around and do nothing.”
+
+Griffin: *Angry* “Yeah, what she said.”
+
+Albert: *Unique* “Clearly you haven’t been listening. I have a plan.”
+
+Albert: *Tired* “Take a nap”
+
+Hapi: “Fine. Be like that. I’m going to go explore these woods and find out what’s out there”
+
+Griffin: “Easy there. We should probably get to know each other”
+
+Hapi: *Happy* “I’m Hapi! Nice to meet you all!”
+
+Artemis: *Unique* “I’m Artemis, and you can count on me to help out.”
+
+Albert: *Tired* “Fine. I’m Albert, trying to take a nap.”
+
+Griffin: “And I’m Griffin. See, that wasn’t so hard”
+
+Griffin: *Unique* “Now we can explore!”
+
+Artemis and Hapi: *Happy* “Yeah!”
+
+Albert: *Tired* “Urgh”
 
 
 **THE SEVENTH NIGHT END**
