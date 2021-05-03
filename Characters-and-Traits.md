@@ -1,4 +1,4 @@
-**Speedy:**
+**Artemis:**
 * Age: 16
 * Strength: 3
 * Agility: 7
@@ -13,7 +13,7 @@ Unique Task: Juggle
 
 Unique Task: Attempt Obstacle Course: +1 Hygiene, -1 Sanity
 
-**Shulk:**
+**Griffin:**
 * Age: 19
 * Strength: 7
 * Agility: 3
@@ -28,7 +28,7 @@ Unique Task: Weight Lift
 
 Unique Task: Push-ups: +1 Sanity, - 1 Hygiene
 
-**Wiz:** 
+**Albert:** 
 * Age: 22
 * Strength: 5
 * Agility: 5
