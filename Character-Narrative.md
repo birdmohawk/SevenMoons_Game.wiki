@@ -59,8 +59,42 @@ Artemis and Hapi: *Happy* “Yeah!”
 
 Albert: *Tired* “Urgh”
 
+**THE FIRST NIGHT**
+
+Hapi: "That was so fun! I wonder what else is out there!"
+
+Griffin: "I'm a little confused though. We walked pretty far, shouldn't we have seen any other animal"
+
+Artemis: "We probably just scared them away. The four of us exploring the forest probably scared off most of them. Especially with a big guy like you"
+
+Griffin *Flexes*: "Thank you!"
+
+Griffin: "Still, we were unarmed. From where I'm fromLots of predators don't mind jumping big guys like me"
+
+Albert: "Griffin's is almost correct. We are not anywhere near our original homes"
+
+Artemis *Angry* : "Oh yeah? What makes you say that? You've just been sleeping all day"
+
+Albert: "Not exactly. Look at the sky. Do any of you recognise anything?"
+
+Hapi *ecstatic*: "I do!"
+
+Hapi *confused*: "Wait...no I don't"
+
+Griffin *confused*: Yeah, I don't see the Southern Anchor or the Cattle Star.
+
+Albert: "Exactly. From your belongings, common language and dress, we all come from the same time and world."
+
+Albert *Unique*: This place however is very different."
+
+Hapi: "WOW! Does that mean we're on an adventure?"
+
+Artemis: "Uh, kid, I don't think that's a good thing"
+
+Hapi *angry*: "Hey! Don't call me a kid. You're not that much older than me."
 
 **THE SEVENTH NIGHT END**
+
 _After everyone has chosen their roles_: And so the seventh night ended. And the beasts did come. Befouled creatures of the land unknown, come to slay the trespassers on their land. The stranded campers braced themselves, there was no going back. They would fight for their freedom, and fight to escape the land they held them hostage.
 
 _Homely Triumph_: But they were fighting for more than their freedom, and in the end, that made the difference. Knowing they could free the townsfolk from their madness, they defeated the demon at the heart of the cursed woods, banishing it from the old world. Soon after, the towns folk returned to normal, and welcome the stranded campers as heroes.
