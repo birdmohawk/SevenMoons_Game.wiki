@@ -1,9 +1,9 @@
 For when a player interacts with another/NPC or play a certain minigame
 
 Day One Interaction lines:
-* Albert: “I really need to go nap. All of this fantasy nonsense is too stressful”
+* Albert: “I really need a nap. All of this fantasy nonsense is too stressful”
 * Griffin: “Oh yeah! Time to show some of those farm smarts my da taught me”
-* Hapi: “It’s time to explore! I wonder if they’ll be any more interesting people to meet”
+* Hapi: “Let's explore! I wonder if they’ll be any more interesting people to meet”
 * Artemis: “Come on, come on. I need to do something already. Don’t leave me hanging”
 
 Day Two Interaction lines:
