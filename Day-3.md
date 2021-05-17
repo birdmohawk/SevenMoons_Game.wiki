@@ -1,12 +1,35 @@
-Unlocks Mysterious Village?
+**All Areas**
+* Gather Greens
+* Gather Amber (very rare to find)
+* Call for Help
 
-* Chop Wood
-* Fish
-* Mine ore
-* Find evidence
-* Scavenge
-* Contemplate
+**Campsite**
+* Cook
+* Nap
+* Drink
+* Eat (positive effects if cooked, negative if not)
+* Unique tasks if resources available
+* Set Traps
+* Build Barricades
+* Maintain Shelter
 * Meditate
+
+**Forest Area:**
+* Chop Wood
+* Scout
 * Hunt
-* Gather
+
+**Mountains**
+* Contemplate
+* Mine Ore
+* Hike
+
+**Riverland's**
+* Fish
 * Bath
+* Scout
+
+**Abandoned Town**
+* Explore
+* Scavenge
+* Find Evidence (Rare to find)
