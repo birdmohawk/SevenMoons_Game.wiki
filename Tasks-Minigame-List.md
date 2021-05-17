@@ -16,7 +16,7 @@ Rapid tap?
 Scout/Hike/Explore:
 Connect the dots or scrub out map
 
-Bath/Maintain shelter
+Bath/Maintain shelter:
 Tap dents/stains
 
 Find Evidence/Scavenge:
