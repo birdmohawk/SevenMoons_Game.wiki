@@ -6,7 +6,7 @@ If no "Trees" layer click "Add sorting layer...".
 Press the + symbol and name the Layer "Trees_Behind".
 Go back to the Tilemap layer and select "Trees_Behind" under Sorting Layer. Set Order in Layer to 0.
 
-2. Using the Tile Palette tool > Trees and Rocks palette, create one line of trees. It doesn't matter in these back layers if they overlap with each other a little bit as they will be half covered by additional Tree Layers. 
+2. Using the Tile Palette tool > Trees and Rocks palette, create one horizontal line of trees. It doesn't matter in these back layers if they overlap with each other a little bit as they will be half covered by additional Tree Layers. 
 3. Duplicate this layer, drag it forward, and move it left or right to avoid repetition. Name this layer something like Trees_Back_02.
 4. With this layer selected, change the Sorting Layer to Trees_Behind and the Order in Layer to 1.
 5. Repeat this process with as many Tree Layers as necessary, using the same Sorting Layer and increasing the Order in Layer for each new Tilemap.
