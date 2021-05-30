@@ -1,4 +1,4 @@
-This is a page with instructions on how to create large areas of trees that are layered correctly using the Tile Palette tool, Sorting Layer and Order in Layer settings. This process avoid having potentially thousands of individual tree objects and instead groups the trees into manageable layers.
+This is a page with instructions on how to create large areas of trees that are layered correctly using the Tile Palette tool, Sorting Layer and Order in Layer settings. This process avoids having potentially thousands of individual tree objects and instead groups the trees into manageable layers.
 
 Steps:
 1. If not created, make a new Tilemap. Call it something like Trees_Back_01. With this Tilemap selected > Inspector > Tilemap Renderer > Additional Settings open the Sorting Layer dropdown. 
