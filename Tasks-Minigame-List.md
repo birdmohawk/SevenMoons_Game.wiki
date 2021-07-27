@@ -1,23 +1,13 @@
-Chop Wood/Mine Ore/Hunt:
-Time strikes to get most resources from the source
+Forest: Chop Wood and Collect Berries
 
-Cook:
-Stirring through movement controls
+Riverlands: Fish and Chop Reeds
 
-Fishing:
-Time pull for good fish then rapid tap to catch the fish
+Mountains: Mine Ore and Exercise
 
-Contemplate/Nap/Meditate: 
-Hold and release mechanic
+Adandonded Town: Scavenge and Find Evidence
 
-Set Traps/Build Barricades:
-Rapid tap?
+Chop Wood/Mine Ore/Fish/chop reeds:
+Time strikes to get most stats from the source
 
-Scout/Hike/Explore:
-Connect the dots or scrub out map
-
-Bath/Maintain shelter:
-Tap dents/stains
-
-Find Evidence/Scavenge:
-Remove rubble/click and drag
+Exercise/Scavenge/Find evidence:
+click and drag
