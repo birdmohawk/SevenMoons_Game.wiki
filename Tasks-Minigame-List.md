@@ -1,4 +1,5 @@
 **Areas + Respective Minigames:**
+
 Forest: Chop Wood and Collect Berries
 
 Riverlands: Fish and Chop Reeds
