@@ -8,7 +8,8 @@ Speed = 1.5 (campsite, probably for other areas too)
 Character Animation (Script)
 
 Animator w/ relevant override controller added (e.g. Albert_Character for Albert)
-Each character will need own animations. Animations placed on timeline should all fit within 0:45 timeframe
+Each character will need own animations. Animations placed on timeline should all fit within 0:45 timeframe.
+Down_Idle will have blinking animation added. 
 
 Box Collider 2D
 
