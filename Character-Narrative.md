@@ -1,13 +1,12 @@
-You are camping out in the wilderness, having a great time with close friends, perhaps even family. It was a good day and an even better night. You lay in your tent, sleeping gently
+Four strangers find themselves waking up in the middle of the woods. 
 
-Suddenly, you jolt awake to the sounds of howling and realize you’re in a completely different place amongst the forest. You don’t recognize anyone around you, and your skin crawls from the way the wind blows. 
+With no recollection of how they got there, they gather themselves to search their surroundings'.
 
-You find yourself surrounded by these four strangers tents, a small dim campfire, and the ruins of over unfortunate campers. Where the dirt road out begins, there stands a cracked notice board with a single piece of parchment. On it, scrawled rough ink, is a single phrase: 
+What draws their eyes is a notice board with a single note, scrawled in blood
 
 _THEY COME IN SEVEN DAYS_
 
-**Opening Character Sequence:**
-After the initial set-up (see above):
+**Day 1 Intro:**
 
 Artemis: *Excited*“Come on you two, what does it say?” (personality of Bart Allen from Young Justice)
 
@@ -69,7 +68,7 @@ Artemis: "We probably just scared them away. The four of us exploring the forest
 
 Griffin *Flexes*: "Thank you!"
 
-Griffin: "Still, we were unarmed. From where I'm fromLots of predators don't mind jumping big guys like me"
+Griffin: "Still, we were unarmed. From where I'm from, lots of predators don't mind jumping big guys like me"
 
 Albert: "Griffin's is almost correct. We are not anywhere near our original homes"
 
@@ -93,18 +92,102 @@ Artemis: "Uh, kid, I don't think that's a good thing"
 
 Hapi *angry*: "Hey! Don't call me a kid. You're not that much older than me."
 
-**THE SEVENTH NIGHT END**
+**THE SECOND DAY**
 
-_After everyone has chosen their roles_: And so the seventh night ended. And the beasts did come. Befouled creatures of the land unknown, come to slay the trespassers on their land. The stranded campers braced themselves, there was no going back. They would fight for their freedom, and fight to escape the land they held them hostage.
+Griffin: "Uh, you might want to take a look at this"
 
-_Homely Triumph_: But they were fighting for more than their freedom, and in the end, that made the difference. Knowing they could free the townsfolk from their madness, they defeated the demon at the heart of the cursed woods, banishing it from the old world. Soon after, the towns folk returned to normal, and welcome the stranded campers as heroes.
+Artemis: "woah..."
 
-_Triumph_: It was almost miraculous the ease of which they dispersed their captors. The creatures leader emerged at the peak of the fighting, and they too were turned. 
+Albert: "Is that...another path?"
 
-_Success_: And in the end, they were free. They had pushed back the horde enough to survive the light of the next day, and upon such a glimpse, the creatures vanished, and the campers found themselves returned to their families, not a single day having passed. Yet the experience would remain within the hearts of those who lived for the rest of their days.
+Hapi: "WOW! This is a magical adventure!"
 
-_Traumatic escape_: But such an escape would come at a cost. Wounds would run deep and no one returned home the same. 
+Artemis: "I think I can hear running water coming that way."
 
-_Imprisoned_: But none would escape to see their homes again. Trapped in cases of amber, they were brought before the creatures leader, and felt dismay at their fates. Eventually, they would be discovered by a new set of campers, yet all of their humanity had vanished, no longer one of the stranded.
+Griffin: "Hey! There's another one here too. Kinda rocky though."
 
-_Everyone Died_: In the end though, the night proved to be their last. No one survived the nights events, no one lived on to tell the tale of the cursed woods. And in the end, no one would remember those who disappeared.
+Albert: "Hmm..."
+
+Artemis: "What you thinking, Glasses?"
+
+Albert: "I think whoever trapped us here wants us to explore. To what end, I don't know"
+
+Griffin: "Sounds like a trap to me"
+
+Hapi: "Why would anyone want to trap us?"
+
+Artemis: "Some sick freak, but we better find them fast"
+
+**SECOND NIGHT**
+
+**THIRD DAY**
+
+Hapi: "Look! Another path."
+
+Albert: "Not just any path. This seems to have been paved"
+
+Artemis: "How?! It's literally next to our camp?! How could anyone do that overnight without us knowing?!"
+
+Griffin: "Maybe I'm not as good at being on watch as I thought I was..."
+
+Albert: "I doubt you could have heard anything. The road seems old, so no doubt the track was most likely covered by foliage rather than built."
+
+Albert: "But even then, we should have noticed it earlier. The same with the other paths."
+
+Hapi: "Hopefully there are people down this way that can help us. I don't like being here."
+
+**THIRD NIGHT**
+
+**FOURTH DAY**
+
+**FOURTH NIGHT**
+
+Griffin: "Is it me, or was there less for us to explore?"
+
+Hapi: "It's darker too. It's getting scarier."
+
+Artemis: "There's also all those strange things we've seen. My gut is telling me this isn't natural."
+
+Albert: "Evidence in that department is rather lacking."
+
+Artemis: "There's no other explanation! It's simply Occam's razor. Heard of that theory, Glasses?"
+
+Albert: "Ah, so you are more than just charging into danger mindlessly"
+
+**FIFTH DAY**
+
+
+
+**FIFTH NIGHT**
+
+**SIXTH DAY**
+
+**SIXTH NIGHT**
+
+The night air still around the campfire, the campers all silent in the glum
+
+**SEVENTH DAY**
+
+Artemis: "Well, this is it"
+
+Albert: "Indeed. It won't be long now"
+
+Hapi: "I'm scared"
+
+Griffin: "Don't worry, I'll protect you"
+
+Hapi: "No, we'll protect each other"
+
+Artemis: "Heck yeah we will!"
+
+Albert: "Come on, let's make final preparations. It won't be long now."
+
+**THE SEVENTH NIGHT**
+
+_After everyone has chosen their roles_: And so the seventh night ended. And the beasts did come. Befouled creatures of the land unknown, come to slay the trespassers on their land. The stranded campers braced themselves, there was no going back.
+
+_Success_: And in the end, they were free. They pushed back the horde enough to survive the light of the next day, and upon such a glimpse, the creatures vanished, and the campers found themselves returned to their homes, to their families. Not a single day had passed since their disappearance, and the memory would vanish shortly thereafter. Yet the experience would remain etched within their hearts a mix of pride and fear looking into the forest gloom.
+
+_Traumatic escape_: They would escape their perilous fate, but such an escape would come at a cost. Wounds would run deep and no one returned home the same. Sanity torn and body weak, each camper would feel the weight of   
+
+_Everyone Died_: In the end though, the night proved to be their last. No one survived the nights events, no one lived on to tell the tale of the cursed woods. And in the end, no one would remember those who disappeared. The creatures returned to their lairs, and awaited the next prey to fall into their trap.
