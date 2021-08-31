@@ -13,10 +13,6 @@ Player one then chooses from the following roles:
 
 Repeat with next player, removing roles already taken by other players. Do so until all Players are assigned independent roles
 
-If role is suitable for character (Stat/s > 10), then add 5 to Survival total
-
-If role is unsuitable for character (Stat/s < 10), minus 10 to Survival total
-
 Threshold for Endings are:
 
 Success: 50
