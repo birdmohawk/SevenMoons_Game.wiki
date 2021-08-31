@@ -2,30 +2,30 @@ Below are a list of proposed Random Encounters of the Fae-like and unFae-like cr
 
 Werewolf
 * Run Away: -1 Hygiene, +2 Sanity
-* Fight: +3 Strenght, -2 Sanity
+* Fight: +3 Strength, -2 Sanity
 
 Good Fairy
-* Accept the deal: +1 to preferred Stat, + 3 to weakened Stat (Does not count as Mystic Deal)
+* Accept the deal: +1 to preferred Stat, +3 to weakened Stat (?)
 * Decline the offer
 
 Evil Fairy
-* Accept the deal: +3 Strength, -2 Sanity, Mystic Deal
+* Accept the deal: +3 Strength, -2 Sanity
 * Decline the offer
 
 Chaotic Fairy
-* Accept the deal: Mystic Deal
-* Decline the offer:
+* Accept the deal: +1 strength, -1 Agility, +1 Int, -1 Sanity, -2 Hygiene
+* Decline the offer: 
 
 Bored Fairy
-* Accept the deal: -20 resources, +1 Sanity, -1 Hygiene, Mystic Deal
+* Accept the deal: +1 Sanity, -3 Hygiene, +1 Agility
 * Decline the offer: -1 sanity
 
 Disguised Demon
-* Accept the deal: Mystic Deal
-* Decline the offer
+* Accept the deal: -1 Sanity, -2 Strength, -3 Hygiene
+* Decline the offer: +1 Sanity
 
 Pixie Village
-* Try holding up a house: -2 Hygiene, Survival Total -10
+* Try holding up a house: -2 Hygiene, +1 Strength
 * Ask for some pixie dust: +2 Agility
 
 Good Witch
