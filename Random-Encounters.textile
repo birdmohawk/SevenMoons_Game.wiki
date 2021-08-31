@@ -13,7 +13,7 @@ Evil Fairy
 * Decline the offer
 
 Chaotic Fairy
-* Accept the deal: +1 strength, -1 Agility, +1 Int, -1 Sanity, -2 Hygiene
+* Accept the deal: +1 strength, -1 Agility, +1 Int, -1 Sanity, +2 Charisma, -2 Hygiene
 * Decline the offer: 
 
 Bored Fairy
@@ -29,17 +29,17 @@ Pixie Village
 * Ask for some pixie dust: +2 Agility
 
 Good Witch
-* Try her brew: +
+* Try her brew: +2 Charisma
 * Go for the knees!: -3 in each stat
 
 Evil Witch
-* Try her brew: 
-* Go for the knees!: Survival Total +10
+* Try her brew: -2 every stat
+* Go for the knees!: +1 every stat
 
 Gnome Lord
-* Bow as instructed:  -1 sanity, +5 Resource
+* Bow as instructed:  -1 sanity, +2 Charisma
 * Flick off his little gnome hat: +2 Intelligence, -1 strength
 
 Fox Spirit
-* Follow: +2 Sanity, +2 Hygiene, +10 Survival Total
+* Follow: +2 Sanity, +2 Hygiene
 * Ignore it
