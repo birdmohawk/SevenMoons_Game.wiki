@@ -1,6 +1,4 @@
-Unity settings for reference.
-
-**Remember if you need to experiment in Unity to do so in your own separate copy of the Unity scene file.**
+When importing new sprites use the following settings in the inspector:
 
 **IMPORTING SPRITES**
 
