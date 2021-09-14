@@ -20,7 +20,6 @@ Issues we should be addressing:
 * Narrative is further explored through random encounters, as well as some minigame ideas (run from bear)
 * Stats for heavier RPG emphasis
 * Need two to three minigames per area, which we are slowly making more progress on (collect berries)
-* Mountain’s area is last area to do (e.g. mining). Just need to be made and add one more minigame idea
 * Hidden secrets to reward explorative players
 * Should there be conditional tasks?
 * Should we have multiplayer?
@@ -28,7 +27,6 @@ Issues we should be addressing:
 
 Riverlands:
 * Fish
-* Boat?
 * Chop Reeds
 
 Abandoned Town:
@@ -36,14 +34,9 @@ Abandoned Town:
 * Find Evidence
 
 Campsite:
-* Sleep
-* Light campfire (?)
 * Cook
+*?
 
 Forest:
 * Chop Wood
 * Exercise
-
-Mountains:
-* Mining
-* Crafting?
