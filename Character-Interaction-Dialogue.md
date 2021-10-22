@@ -19,10 +19,10 @@ Day Three Interaction lines:
 * Artemis:
 
 Day Four Interaction lines:
-* Albert:
-* Griffin:
-* Hapi:
-* Artemis:
+* Albert: "I never thought I'd get along with such an eclectic group of people. It's...nice"
+* Griffin: "Huh, maybe you guys are right. Maybe I do need to get out more"
+* Hapi: "It's like we're all from a story I read. Wait, does that mean we get magic swords?"
+* Artemis: "I must seem pretty lousy to you all, being a gutter kid and that"
 
 Day Five Interaction lines:
 * Albert:
@@ -42,11 +42,6 @@ Day Seven Sane Interaction lines:
 * Hapi:"I'm scared. Are we going to be ok?"
 * Artemis: "It's like I've got a bad itch now in the back of my mind. Like tomorrows never gonna come"
 
-Day Seven Insane Interaction lines:
-* Albert: "yes...It's finally clear to me...after all this time....hehehe...."
-* Griffin:"*Growls*"
-* Hapi:"Why don't you come play with me? I found a pretty little skull for us to play with"
-* Artemis: "Can't stop. Can't stop moving. Need to fight. Need to do. Must fight"
 
 First time minigame dialogue:
 * Chop Wood: Griffin: “You want to chop some wood hey? Well, let an expert show you how it’s done”
