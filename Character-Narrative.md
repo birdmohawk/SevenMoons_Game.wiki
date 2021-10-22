@@ -120,39 +120,48 @@ Artemis: "Some sick freak, but we better find them fast"
 
 **SECOND NIGHT**
 
+
 **THIRD DAY**
 
-Hapi: "Look! Another path."
+Hapi: "
 
-Albert: "Not just any path. This seems to have been paved"
+Albert: ""
 
-Artemis: "How?! It's literally next to our camp?! How could anyone do that overnight without us knowing?!"
+Artemis: ""
 
-Griffin: "Maybe I'm not as good at being on watch as I thought I was..."
+Griffin: ""
 
-Albert: "I doubt you could have heard anything. The road seems old, so no doubt the track was most likely covered by foliage rather than built."
+Albert: ""
 
-Albert: "But even then, we should have noticed it earlier. The same with the other paths."
+Albert: ""
 
-Hapi: "Hopefully there are people down this way that can help us. I don't like being here."
+Hapi: ""
 
 **THIRD NIGHT**
+
+Everyone sat silently, everyone no closer to leaving home
+
+Artemis: "....so....where did you guys come from?"
+
+
+
+Artemis: "I...uh...I don't have a home."
 
 **FOURTH DAY**
 
 **FOURTH NIGHT**
 
-Griffin: "Is it me, or was there less for us to explore?"
+Griffin: "Is it me, or was there more freaky things happening to us out there?"
 
 Hapi: "It's darker too. It's getting scarier."
 
-Artemis: "There's also all those strange things we've seen. My gut is telling me this isn't natural."
+Artemis: "Yeah,I don't think your science is telling me this isn't natural."
 
 Albert: "Evidence in that department is rather lacking."
 
 Artemis: "There's no other explanation! It's simply Occam's razor. Heard of that theory, Glasses?"
 
-Albert: "Ah, so you are more than just charging into danger mindlessly"
+Albert: "Ah, so you are more than just charging into danger mindlessly."
 
 **FIFTH DAY**
 
@@ -176,7 +185,7 @@ Hapi: "I'm scared"
 
 Griffin: "Don't worry, I'll protect you"
 
-Hapi: "No, we'll protect each other"
+Hapi: "No, we'll protect each other."
 
 Artemis: "Heck yeah we will!"
 
@@ -184,10 +193,32 @@ Albert: "Come on, let's make final preparations. It won't be long now."
 
 **THE SEVENTH NIGHT**
 
-_After everyone has chosen their roles_: And so the seventh night ended. And the beasts did come. Befouled creatures of the land unknown, come to slay the trespassers on their land. The stranded campers braced themselves, there was no going back.
+And so the seventh began. Before the final embers of the fire withered and died, the beasts did come. Befouled creatures of the unknown land , come to slay the unwitting trespassers on their land. The stranded campers braced themselves; there was no going back. The cursed spirit that ruled this realm came forth, ready 
 
-_Success_: And in the end, they were free. They pushed back the horde enough to survive the light of the next day, and upon such a glimpse, the creatures vanished, and the campers found themselves returned to their homes, to their families. Not a single day had passed since their disappearance, and the memory would vanish shortly thereafter. Yet the experience would remain etched within their hearts a mix of pride and fear looking into the forest gloom.
+_Success_: The creature failed to realise that these were not regular prey. And in the end, the prey broken the cycle. They pushed back the horde, and slayed the spirit, and upon their death cry, the creatures vanished, and the campers, basked in white light of a rising sun, found themselves whisked back to their homes, to their families. Not a single day had passed since their disappearance, and the memory would vanish shortly thereafter. Yet the experience would remain etched within their hearts a mix of pride and fear looking into the forest gloom.
 
-_Traumatic escape_: They would escape their perilous fate, but such an escape would come at a cost. Wounds would run deep and no one returned home the same. Sanity torn and body weak, each camper would feel the weight of   
+Artemis: There were many lessons learned in that forest. For Artemis, it meant asking for help. Shortly after she returned, she found shelter at an orphanage, learned to read and write, and helped the younger ones straighten up to be adopted. Her rakish charm always worked with the troublemakers. She never found a family herself, moving out a few years once she came of age, but was more than happy to have done something for those less fortunate.
 
-_Everyone Died_: In the end though, the night proved to be their last. No one survived the nights events, no one lived on to tell the tale of the cursed woods. And in the end, no one would remember those who disappeared. The creatures returned to their lairs, and awaited the next prey to fall into their trap.
+Hapi: For Hapi, it felt like a dream, a true fairytale ending. She often wrote and drew about her adventures, even adding details to dramatise the experience. Eventually, over time, she wrote a series about her adventure, and became rather popular with child readers. She always kept her first draft close to hand, a way to remember the friends she made all that time ago.
+
+Griffin: Expecting a heroes welcome, Griffin made a scene when he woke up, only for reality to come crashing down. The taste for glory was something a simple farmhand never had, especially not in some fantastical woods. So Griffin decided to change that. Going out on his own, Griffin took a word from Alberts book and a page from Artemis, and became an adventurer, a worker and fighter for hire. He quickly got a reputation for good work and his backwards but gentle nature.
+
+Albert: The experience changed Albert the most, the company of others was far from what he was used to. He felt lonely without his friends, and reached out to those of different backgrounds, to learn. In a strange way, the forest had tested him for what he should find in his future friends, and he has never felt happier.
+
+Eventually, in a distant future, they found themselves meeting again, not as strangers, but old lost friends from a time long forgotten.
+
+_Traumatic escape_: The prey would escape their perilous fate, but such an escape would come at a cost. Once the beasts were gone, the campers were awash in strange light and awoke in the woods outside their home towns, never to see the others again. Wounds would run deep and no one returned home the same. Sanity torn and body weak, each camper would feel a pit in their stomach that would swallow the rest of their lives into one dark void.
+
+Artemis: Never one to stay still, a close shave with death kept Artemis more on her toes. She left her village, and was never seen again. A few whispered she tried to find an ancient ruin, a way to enter a realm only spoken of in hushed tones. Others say she went mad, that she became a witch in the plains, cursing those who went looking for her. The only certainty is that whatever happened the night she awoke in the forest broke her.
+
+Hapi: For Hapi, the nightmares never went away. She was shunned by all she spoke with about them. She scared her parents and teachers with each description, each drawing she drew of the encounters, reminded every day that they were not real. In the end, she learned to cope with the images burned into her mind, even if her body could not.
+
+Albert: The experience had scarred Albert, being so close to death. He sunk further into his studies, looking into the arcane, the fantastical and the nonsensical. He forgot to eat regularly, and barely left for home. In the libraries of his hometown, it is said he still haunts the library, his skeletal frame terrifying all who come to his dark corner.
+
+Griffin: The loss bruised Griffins ego the worst. He couldn't protect anyone in the end, not without such lasting injuries for everyone. He tripled his regular load of work, exhausting himself day in and day out. He would mutter the name of his friends under his breath every time, a mantra to remind him why he was doing this. His work on the farm never stopped, and the forests near his home remain bare to this day.
+
+The forest remained as it ever was, with unwitting souls taken from their homes. Whispers of a cursed woodland spirit
+
+_Everyone Died_: In the end though, the night proved to be their last. No one survived the battle, their efforts for vain. No one would live on to tell the tale of the cursed woods. And in the end, no one would remember those who disappeared. The creatures returned to their lairs, and awaited the next prey to fall into their trap.
+
+And so, we begin our tale again, with four strangers waking up in the middle of a mysterious forest.
