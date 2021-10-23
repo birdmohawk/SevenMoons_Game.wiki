@@ -82,92 +82,233 @@ Hapi *confused*: "Wait...no I don't"
 
 Griffin *confused*: Yeah, I don't see the Southern Anchor or the Cattle Star.
 
-Albert: "Exactly. From your belongings, common language and dress, we all come from the same time and world."
+Albert: "Exactly. From your belongings, common language and dress, we all come from the same nation."
 
 Albert *Unique*: This place however is very different."
 
 Hapi: "WOW! Does that mean we're on an adventure?"
 
-Artemis: "Uh, kid, I don't think that's a good thing"
+Artemis: "Uh, Kid, I don't think that's a good thing"
 
 Hapi *angry*: "Hey! Don't call me a kid. You're not that much older than me."
 
 **THE SECOND DAY**
 
-Griffin: "Uh, you might want to take a look at this"
+Artemis: Hey Muscles, wake up, you were supposed to be on watch
 
-Artemis: "woah..."
+Griffin: Oh, sorry about that. Guess I'm not used to staying up at night
 
-Albert: "Is that...another path?"
+Artemis: I'm just glad nothing weird happened while we were sleeping
 
-Hapi: "WOW! This is a magical adventure!"
+Albert: If I were to guess, this area itself is warded against what lurks beyond the tree line
 
-Artemis: "I think I can hear running water coming that way."
+Hapi: WOW! This is a magical adventure!
 
-Griffin: "Hey! There's another one here too. Kinda rocky though."
+Artemis: Heavens Kid, how can this not be scary to you?
 
-Albert: "Hmm..."
+Griffin: I mean, we can just stay here until adults come along then right?
 
-Artemis: "What you thinking, Glasses?"
+Albert: I doubt it. Given the notice, we need supplies for when the ward comes down on the seventh night
 
-Albert: "I think whoever trapped us here wants us to explore. To what end, I don't know"
+Artemis: You mean we'll be attacked?!
 
-Griffin: "Sounds like a trap to me"
+Albert: I'm 9 million percent sure, given the noises we heard last night
 
-Hapi: "Why would anyone want to trap us?"
+Griffin: Well if nothing attacks us during the day, then exploring n getting supplies should be easy as for that night
 
-Artemis: "Some sick freak, but we better find them fast"
+Hapi: Yay! Let's go explore again!
 
 **SECOND NIGHT**
+
+Hapi: What we find? What we find?
+
+Artemis: Fish, and some freakish monster the size of Muscles and twice as hairy
+
+Griffin: I'll have you know I'm rather clean cut thank you! And at least a bunch of wolves didn't attack you
+
+Albert: And I think I found us a clue from a library I stumbled across
+
+Griffin: Really? A library out here? What'd it say
+
+Albert: It was rather unclear, but given how the books were written, it treats the folklore of my home as true
+
+Artemis: Well that clears up the monster
+
+Hapi: That also explains the pixies I met
+
+Everyone else:....you met PIXIES!!!!!!
+
+Hapi: Didn't I tell you guys? I was walking down the path when....
 
 
 **THIRD DAY**
 
-Hapi: "
+Hapi: Oh, did I tell you about the Pixie's last night?
 
-Albert: ""
+Albert: Yes Hapi, you did.
 
-Artemis: ""
+Artemis: Come on Glasses
 
-Griffin: ""
+Albert: It's in my nature you might say, just as it is yours to give us simplistic nicknames
 
-Albert: ""
+Artemis: Oh yeah? What nickname would you give yourself? and what about me?
 
-Albert: ""
+Albert: I would call you Monkey and myself Intelligentsia, each for our greatest strengths
 
-Hapi: ""
+Artemis: Nope. Way too dumb, even for you Glasses
+
+Griffin and Hapi: Can we try too?
+
+Artemis: Sure, why not
+
+Griffin: How about you're Swift and I'm Strong?
+
+Artemis: well, at least you tried Muscles
+
+Hapi: Oh, I've got one! I'd call you...Artie! and I'd keep myself as Hapi, but with enthusiasm!
+
+Artemis: Not bad, I like it. Tell you what, I'll let you call me Artie if I can keep calling you Kid.
+
+Hapi: ...hmmm....deal! But only you because you're my friend
+
+Artemis: ha, I guess we all are aren't we
+
 
 **THIRD NIGHT**
 
 Everyone sat silently, everyone no closer to leaving home
 
-Artemis: "....so....where did you guys come from?"
+Artemis: ....so....where did you guys come from?
 
+Hapi: Where did we...come from? I don't get it
 
+Albert: You want us to know about the each other I take it? To better be friends or for our survival?
 
-Artemis: "I...uh...I don't have a home."
+Artemis: Sure Glasses, whatever you  want. It's not like you want to be friends with any of us anyway
+
+Albert: That...that's not strictly true. I'm not used to such company, I often study alone at the college
+
+Griffin: You must be super smart to be studying at college
+
+Albert: That's nothing without the power to back it up most of the time. You already know star charts and can chop wood like it was nothing.
+
+Griffin: Well you know me, farmhand of me pa's farm. I don't get out out much, lots of work to do, no time for reading really. Gotta know the basics tho right?
+
+Hapi: My turn, my turn! I grew up in a house with my mum and dad near a big forest full of birds and adventure. I go to school and write
+
+Hapi: Now your turn Artie! Where do you come from?
+
+Artemis: I...uh...I don't have a home, kid. I'm an orphan
+
+Hapi: What are orphans?
+
+Griffin: Kids with no parents, my pa says they were born with rotten luck. Most fairy tales I heard had...
+
+Albert: That's quite enough you two. I suggest we go and rest now. I'll take first watch this time.
+
+Artemis, muttering under her breath: thanks glasses
 
 **FOURTH DAY**
 
+Griffin: Hey Al! What you doing up so early?
+
+Albert: I couldn't sleep, a thought occurred to me on watch and I couldn't shake it
+
+Griffin: If it's from you, it's probably important
+
+Albert: From the sounds of things, we all lived near forests. I'd guess Artemis was the same.
+
+Griffin: Yeah, and?
+
+Albert: If our attire is anything to go by we live in the same nation. So tell me, have you heard of 
+
+Griffin: eeerrr, you heard of that too? I thought it only took orphans, and I ain't no orphan
+
+Albert: True, but what I read in that library hints at abductions being children, teens that need to be taught a lesson of teamwork or skepticism.
+
+Griffin: You don't sound too convinced if you ask me. Or clear thinkin'
+
+Albert: It's too clean cut, too precise. I need more details. I'll try and find that library again today. Wish me luck
+
+Griffin: Uh, good luck I guess?
+
 **FOURTH NIGHT**
 
-Griffin: "Is it me, or was there more freaky things happening to us out there?"
+Griffin: Is it me, or was there more freaky things happening to us out there?
 
-Hapi: "It's darker too. It's getting scarier."
+Hapi: It's darker too. It's getting scarier.
 
-Artemis: "Yeah,I don't think your science is telling me this isn't natural."
+Artemis: Yeah, I don't think any amount of normal is happening anymore.
 
-Albert: "Evidence in that department is rather lacking."
+Albert: Evidence in that department is considerable, but there's more.
 
-Artemis: "There's no other explanation! It's simply Occam's razor. Heard of that theory, Glasses?"
+Artemis: There's no other explanation! It's simply Occam's razor. Heard of that theory, Glasses?
 
-Albert: "Ah, so you are more than just charging into danger mindlessly."
+Albert: Ah, so you are more than just charging into danger mindlessly. But you are right.
+
+Albert placed down a book he grabbed from the mysterious library
+
+Hapi: Wow, what is it? It looks like a story book my mum read to me as a baby
+
+Albert: Because, in essence it is. It is the truth of the Forest of the Seven Moons
+
+Griffin: You really did find it then
+
+Artemis: Wait, it says here that troubled teens are taken to be tested, to be hunted by a dark spirit that feeds on their souls
+
+Albert: Yes. And we only have three more days to prepare ourselves for its attack
 
 **FIFTH DAY**
 
+Hapi: Hey Artie, have you ever thought that this is just one long dream?
 
+Artemis: Of course
+
+Hapi: It's just...with what was written in that book, I want it to be a dream. A cool one where we all win in the end
+
+Artemis: Well, what do you normally do when you have a scary or cool dream?
+
+Hapi: I try and talk to my classmates but most of them don't. So I write and draw in my journals instead. Mum says they're quite pretty
+
+Artemis: That...actually sounds rather nice
+
+Hapi: What about you? You don't have a family or school so I want to know, what keeps you busy when bad stuff happens
+
+Artemis: Well, Im not usually good with people, but I moving, occasionally helping people as I go
+
+Hapi: That sounds really cool! You sound like a superhero
+
+Artemis: It's nothing flashy like that, just deliveries, helping old ladies cross the street, that sort of thing
+
+Hapi: Still, when I grow up I want to be as cool as you are Artie!
+
+Artemis: We're not that far off in age y'know? But in that case, let's try and make this cool dream end so we can both grow up as we want to
 
 **FIFTH NIGHT**
+
+Hapi: Hey everyone! I thought we could share future stories!
+
+Albert: Future stories?
+
+Artemis: Hapi and I were talking about it earlier. She wants to write and I'd like to help people a bit more
+
+Hapi: Like a superhero!
+
+Artemis: Remember Kid, nothing that flashy
+
+Albert: Now that I think about it, I wouldn't mind getting to know my classmates more, probably go from there. What about you Griffin?
+
+Griffin: I'm not sure. Being a farmhands all I've known
+
+Artemis: Come on Muscles, you gotta be thinking of getting out there, helping people like you have us
+
+Albert: Are you suggesting he become like an adventurer from one of those fairy tales?
+
+Griffin: Hey, I like that word. Mind if I keep it?
+
+Hapi: yeah! Adventurer Griffin, defender of the weak, protector of the helpless!
+
+Laughter filled the void surrounding the camp
 
 **SIXTH DAY**
 
@@ -185,7 +326,7 @@ Hapi: "I'm scared"
 
 Griffin: "Don't worry, I'll protect you"
 
-Hapi: "No, we'll protect each other."
+Hapi: "No, we'll protect each other"
 
 Artemis: "Heck yeah we will!"
 
