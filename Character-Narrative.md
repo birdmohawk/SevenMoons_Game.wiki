@@ -312,9 +312,33 @@ Laughter filled the void surrounding the camp
 
 **SIXTH DAY**
 
+Hapi: Why...why is there so much blood now?
+
+Artemis: I knew we were running out of time, but this is just super dark
+
+Albert: It's the Forest Spirit, it's sending us a final warning. It has been during the days but it's not been this bad
+
+Griffin: No time to waste then, ye?
+
+Artemis: What do you mean?
+
+Griffin: Well if this spirit thing wants to take us on, we gotta get ready to beat it when it gets here
+
+Albert: I'm glad your spirits are not dashed. It's what we need most right now given what we face
+
+Hapi: Is it that scary?
+
+Albert: I'm not saying that, but we are probably better prepared than most. We are ready defeat this thing
+
+Artemis: Don't worry Kid, we can beat it. Besides I've got your back
+
+Hapi: And I have yours!
+
 **SIXTH NIGHT**
 
 The night air still around the campfire, the campers all silent in the glum
+
+No one wanted to speak, an early night preferred for an early start the next day
 
 **SEVENTH DAY**
 
