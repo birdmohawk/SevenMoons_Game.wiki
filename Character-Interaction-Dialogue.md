@@ -31,10 +31,10 @@ Day Five Interaction lines:
 * Artemis: Huh, I'm more worried about you guys than myself for once
 
 Day Six Interaction lines:
-* Albert:
-* Griffin:
-* Hapi:
-* Artemis:
+* Albert: If I could know more, this place would be the find of the century
+* Griffin: Just gotta train a little more and I'll be ready
+* Hapi: Everyone's getting scarier now. I want to wake up now
+* Artemis: Two more days...No time to mess around I guess
 
 Day Seven Interaction lines:
 * Albert: I underestimated this place. Whatever is holding us here is determined to not let go
