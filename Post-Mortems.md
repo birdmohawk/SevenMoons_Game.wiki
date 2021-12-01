@@ -30,3 +30,30 @@ _**Alpha Post Mortem**_
 * Timelining out the semester and breaking down the work more, because we know how long and much time tasks need
 * Listing out how many assets we need for something
 
+
+_**Final Product Post Mortem**_
+
+**The Victories**
+* The game works and is finished
+* cut content where we needed to
+* All minigames worked
+* Polishing done well
+* Art was great
+* Got through sprints and stuff done well
+* Deadlines met and not last minute
+* Communication improved
+* Solving our own problems
+* participating in events equally
+
+**The Failings**
+* Participation in testing and more thorough testing
+* work on prioritising
+* PR, blogs specifically
+* clearer planning and brief
+* UI planned out better
+
+**The Future Hope**
+* More concrete plan and timeline
+* more flow diagrams and design work for certain parts of the game, for individuals and group
+* better plans for coding
+* See faceplants for other things we'd do next time
